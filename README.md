@@ -6,10 +6,12 @@
 | ------- |
 | [0169-majority-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/0169-majority-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/1838-frequency-of-the-most-frequent-element) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/0169-majority-element) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/3005-count-elements-with-maximum-frequency) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -23,6 +25,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/0169-majority-element) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/3005-count-elements-with-maximum-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
