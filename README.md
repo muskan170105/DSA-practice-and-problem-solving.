@@ -6,11 +6,13 @@
 | ------- |
 | [0169-majority-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/0169-majority-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/0169-majority-element) |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/3005-count-elements-with-maximum-frequency) |
 ## Divide and Conquer
 |  |
@@ -42,6 +44,7 @@
 |  |
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Prefix Sum
 |  |
 | ------- |
