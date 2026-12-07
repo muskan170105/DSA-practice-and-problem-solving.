@@ -53,4 +53,8 @@
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/1838-frequency-of-the-most-frequent-element) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/muskan170105/DSA-practice-and-problem-solving./tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
